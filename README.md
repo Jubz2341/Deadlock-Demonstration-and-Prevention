@@ -1,12 +1,31 @@
-# Deadlock-Demonstration-and-Prevention
-This project explores deadlocks through the Dining Philosophers Problem. A deadlock-prone implementation is developed first, followed by a deadlock-free solution using resource ordering or try-lock mechanisms.
+# Deadlock Demonstration and Prevention
 
-# Two implementations are provided: 
-1. Deadlock-Prone Version
-2. Deadlock-Free Version
-  
-The program illustrates how circular waiting leads to deadlock and how proper resource management techniques can eliminate it.
+A C concurrency project using the Dining Philosophers problem to show what happens when threads wait indefinitely for resources held by one another, and how resource management can prevent that situation.
 
-# Compilation
-- gcc deadlock_oghenedore.c -o deadlock -pthread
-- gcc deadlock_free_oghenedore.c -o deadlock_free -pthread
+## Implementations
+
+- [Deadlock-prone version](deadlock_oghenedore.c): demonstrates circular waiting.
+- [Deadlock-free version](deadlock_free_oghenedore.c): demonstrates a prevention strategy.
+
+## Build and run
+
+Requires GCC and POSIX threads on a Linux-compatible environment.
+
+```bash
+gcc deadlock_oghenedore.c -o deadlock -pthread
+gcc deadlock_free_oghenedore.c -o deadlock_free -pthread
+
+./deadlock
+# If it hangs, press Ctrl+C to stop it.
+./deadlock_free
+```
+
+## Demonstration
+
+### Deadlock occurrence
+![Deadlock occurrence](Screenshots%20demonstrating%20deadlock%20occurrence.jpg)
+
+### Deadlock prevention
+![Deadlock resolution](Screenshots%20demonstrating%20deadlock%20resolution.jpg)
+
+[Read the written analysis](Written%20Analysis.pdf) for additional discussion.
