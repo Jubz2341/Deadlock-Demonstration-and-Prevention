@@ -29,3 +29,10 @@ gcc deadlock_free_oghenedore.c -o deadlock_free -pthread
 ![Deadlock resolution](Screenshots%20demonstrating%20deadlock%20resolution.jpg)
 
 [Read the written analysis](Written%20Analysis.pdf) for additional discussion.
+
+
+## Demo screenshot
+
+Dining philosophers demonstration. Exit 124 is expected here because the continuously running program was deliberately stopped after three seconds.
+
+![Deadlock Demonstration and Prevention demo output](03-Deadlock-Demonstration-and-Prevention%281%29.png)
