@@ -25,7 +25,7 @@ pthread_mutex_lock(&chopstick[left]);
 printf("Philosopher %d picked up chopsticks %d.\n", id, left);
 
 if (pthread_mutex_trylock(&chopstick[right]) == 0) {
-printf("Philosopher %d picked up chopsticks %d and is eating.\n", right);
+printf("Philosopher %d picked up chopsticks %d and is eating.\n", id, right);
 sleep(2);
 
 pthread_mutex_unlock(&chopstick[right]);
